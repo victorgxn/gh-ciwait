@@ -550,7 +550,7 @@ func TestListingsWithHoles(t *testing.T) {
 
 // TestCachesInOddFolders has a folder whose name would mean something else in a pattern, and one that isn't there.
 func TestCachesInOddFolders(t *testing.T) {
-	dir := filepath.Join(t.TempDir(), "[odd] {a,b}*")
+	dir := filepath.Join(t.TempDir(), "[odd] {a,b}") // no asterisk: Windows takes none in a name
 	if files, _, err := Caches(dir); err != nil || len(files) != 0 {
 		t.Errorf("nothing there yet: %q, %v", files, err)
 	}
