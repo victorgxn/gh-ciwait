@@ -1,0 +1,18 @@
+name: A finding is wrong
+description: It blames the wrong thing, promises too much, or misses what really slows you down.
+labels: [finding]
+body:
+  - type: input
+    attributes:
+      label: Repository
+      description: If it is public. The report can then be reproduced from its history.
+  - type: textarea
+    attributes:
+      label: What the report says
+      description: The finding as printed, and the output of `gh ciwait --version`.
+    validations: {required: true}
+  - type: textarea
+    attributes:
+      label: What is really going on
+      description: How you know, and what happened if you tried the fix. `gh ciwait compare --pr N` measures it.
+    validations: {required: true}

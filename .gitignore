@@ -1,0 +1,6 @@
+/gh-ciwait
+/gh-ciwait.exe
+/dist/
+*.test
+*.out
+.DS_Store
